@@ -22,7 +22,7 @@ After building a database in SQLite, I wrote queries to answer questions from HR
 The third thing that you made for the project. Write a description of what you did, and include a link to the file and/or a screenshot.[LINK](https://public.tableau.com/app/profile/ann.pregler/viz/Helpdesk_17323969773640/TicketsDashboard)
 
 
-### Business Value
+## Business Value
 
 Write a short paragraph about how you met the criteria of your task, and how business users would be able to use your deliverables to meet their needs.
 
