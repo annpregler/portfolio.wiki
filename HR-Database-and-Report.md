@@ -1,8 +1,3 @@
-# HR Database and Report
-
-_By Ann Pregler_
-
-
 
 ## Task
 
